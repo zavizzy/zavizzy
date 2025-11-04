@@ -22,16 +22,15 @@
 - 🌱 Изучаю: **Django, FastAPI и другие Python фреймворки для бэкенда**
 - 💻 Технологии: **Python, SQL, HTML, Telegram API, AI-инструменты**
 - 📫 Связь: **Telegram: [@Zavizzy](https://t.me/Zavizzy)**
-- ⚡ Интересный факт: **Создаю ботов, которые умеют анализировать новости с помощью ИИ**
 
 ### 🚀 Мои проекты:
 - **📰 NewsBot** - Умный Telegram-бот для агрегации новостей с AI-анализом и отслеживанием курсов валют
 
 ### 📊 Статистика:
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default" alt="Статистика" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zavizzy&show_icons=true&theme=default" alt="Статистика" />
 </p>
 
 <p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Просмотры+профиля&color=blueviolet" alt="Счетчик просмотров" />
+  <img src="https://komarev.com/ghpvc/?username=zavizzy&label=Просмотры+профиля&color=blueviolet" alt="Счетчик просмотров" />
 </p>
